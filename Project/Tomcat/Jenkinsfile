@@ -49,29 +49,13 @@ pipeline{
              }
         }
         stage ('Static Code Analysis') {
-             # environment {
-             # scannerHome = tool 'SONAR_SCANNER'
-             # }
              steps {
                 echo 'Running Static Code Analysis'
-              #   withSonarQubeEnv('SONAR_HOME') {
-               #  sh '${scannerHome}/bin/sonar-scanner'
-              #   }
             }
         }
 	stage('Jfrog Artifact Upload') {
             steps {
-             # rtUpload (
-             #   serverId: 'artifactory',
-             #   spec: '''{
-             #         "files": [
-             #           {
-              #            "pattern": "*.war",
-             #              "target": "local-snapshot-repo"
-             #           }
-             #       ]
-             #   }'''
-            #  )
+				echo 'Running Jfrog Artifactory'
           }
         }
         stage ('Tomcat Deployment') {
