@@ -17,7 +17,7 @@ metadata:
     alb.ingress.kubernetes.io/healthy-threshold-count: '2'
     alb.ingress.kubernetes.io/unhealthy-threshold-count: '2'
     alb.ingress.kubernetes.io/listen-ports: '[{"HTTPS":443}, {"HTTP":80}]'
-    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:ap-south-1:480278898183:certificate/da7e42c3-9044-403a-a363-b9ba9b0f3dd1
+    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:ap-south-1:480278898183:certificate/af81c147-31be-4aec-8614-bd6d57668d27
     alb.ingress.kubernetes.io/ssl-redirect: '443'
 spec:
   ingressClassName: my-aws-ingress-class 
